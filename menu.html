@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Lumina Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 10rem 0 4rem;
+            background-color: var(--color-primary-dark);
+            color: var(--color-white);
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: var(--color-white);
+            margin-bottom: 1rem;
+        }
+        .menu-category {
+            margin-bottom: 5rem;
+        }
+        .menu-category-title {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--color-secondary-light);
+            padding-bottom: 1rem;
+        }
+        .menu-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .menu-item {
+            display: flex;
+            gap: 1rem;
+            background: var(--color-white);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-fast);
+        }
+        .menu-item:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-5px);
+        }
+        .menu-item-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--color-secondary);
+        }
+        .menu-item-info {
+            flex: 1;
+        }
+        .menu-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+        .menu-item-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--color-primary-dark);
+        }
+        .menu-item-price {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            color: var(--color-secondary);
+            font-size: 1.2rem;
+        }
+        .menu-item-desc {
+            font-size: 0.9rem;
+            color: var(--color-text-light);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumina.</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html" class="active">Menu</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span style="background-color: var(--color-primary-dark);"></span>
+                <span style="background-color: var(--color-primary-dark);"></span>
+                <span style="background-color: var(--color-primary-dark);"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>Our Menu</h1>
+            <p>Carefully curated, perfectly crafted.</p>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section class="section" style="background-color: var(--color-bg);">
+        <div class="container">
+            
+            <!-- Hot Coffee -->
+            <div class="menu-category fade-in">
+                <h2 class="menu-category-title">Hot Coffee</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Espresso" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Espresso</span>
+                                <span class="menu-item-price">$3.00</span>
+                            </div>
+                            <p class="menu-item-desc">Rich, intense, and aromatic double shot.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Cappuccino" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Cappuccino</span>
+                                <span class="menu-item-price">$4.50</span>
+                            </div>
+                            <p class="menu-item-desc">Espresso topped with a deep layer of foamed milk.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Latte" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Caffè Latte</span>
+                                <span class="menu-item-price">$4.50</span>
+                            </div>
+                            <p class="menu-item-desc">Espresso with steamed milk and a light layer of foam.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Mocha" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Caffè Mocha</span>
+                                <span class="menu-item-price">$5.00</span>
+                            </div>
+                            <p class="menu-item-desc">Espresso combined with bittersweet chocolate and steamed milk.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cold Beverages -->
+            <div class="menu-category fade-in">
+                <h2 class="menu-category-title">Cold Beverages</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Cold Brew" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Cold Brew</span>
+                                <span class="menu-item-price">$4.50</span>
+                            </div>
+                            <p class="menu-item-desc">Slow-steeped for a super smooth, less acidic taste.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Iced Latte" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Iced Latte</span>
+                                <span class="menu-item-price">$5.00</span>
+                            </div>
+                            <p class="menu-item-desc">Chilled espresso over ice and milk.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Snacks & Desserts -->
+            <div class="menu-category fade-in">
+                <h2 class="menu-category-title">Snacks & Desserts</h2>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Croissant" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Almond Croissant</span>
+                                <span class="menu-item-price">$3.75</span>
+                            </div>
+                            <p class="menu-item-desc">Flaky, buttery pastry filled with sweet almond frangipane.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/images/.png" alt="Muffin" class="menu-item-img">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <span class="menu-item-title">Blueberry Muffin</span>
+                                <span class="menu-item-price">$3.50</span>
+                            </div>
+                            <p class="menu-item-desc">Freshly baked with plump blueberries and a crumb topping.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border: none;">
+                <p>&copy; <span id="current-year"></span> Lumina Café. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

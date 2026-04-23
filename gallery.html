@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Lumina Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 10rem 0 4rem;
+            background-color: var(--color-primary-dark);
+            color: var(--color-white);
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: var(--color-white);
+            margin-bottom: 1rem;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            box-shadow: var(--shadow-sm);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(44, 30, 22, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition-fast);
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .gallery-overlay span {
+            color: var(--color-white);
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            transform: translateY(20px);
+            transition: var(--transition-fast);
+        }
+        .gallery-item:hover .gallery-overlay span {
+            transform: translateY(0);
+        }
+        .gallery-item.wide {
+            grid-column: span 2;
+            aspect-ratio: 2 / 1;
+        }
+        @media (max-width: 768px) {
+            .gallery-item.wide {
+                grid-column: span 1;
+                aspect-ratio: 1 / 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Lumina.</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span style="background-color: var(--color-primary-dark);"></span>
+                <span style="background-color: var(--color-primary-dark);"></span>
+                <span style="background-color: var(--color-primary-dark);"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-in">
+            <h1>Our Gallery</h1>
+            <p>Glimpses of our space and craft.</p>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="section" style="background-color: var(--color-bg);">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item wide fade-in">
+                    <img src="assets/images/.png" alt="Barista pouring coffee">
+                    <div class="gallery-overlay"><span>The Craft</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="assets/images/.png" alt="Latte Art">
+                    <div class="gallery-overlay"><span>Latte Art</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="assets/images/.png" alt="Iced Coffee">
+                    <div class="gallery-overlay"><span>Refreshing</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="assets/images/.png" alt="Pastry">
+                    <div class="gallery-overlay"><span>Baked Daily</span></div>
+                </div>
+                <div class="gallery-item wide fade-in">
+                    <img src="assets/images/.png" alt="Interior">
+                    <div class="gallery-overlay"><span>Our Space</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border: none;">
+                <p>&copy; <span id="current-year"></span> Lumina Café. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
